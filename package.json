@@ -1,0 +1,59 @@
+{
+  "name": "@sidehop/pi-provider",
+  "version": "0.1.0",
+  "description": "Sidehop for the pi coding agent: 40 open models with tool calling, 14 of them uncensored, through one API.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Sidehop (https://sidehop.com/)",
+  "homepage": "https://sidehop.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SidehopAI/pi-provider.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SidehopAI/pi-provider/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "pi-coding-agent",
+    "model-provider",
+    "sidehop",
+    "uncensored",
+    "openai-compatible",
+    "deepseek",
+    "glm",
+    "kimi",
+    "qwen"
+  ],
+  "files": [
+    "index.ts",
+    "models.ts",
+    "models.json"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "update-models": "node scripts/update-models.ts"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.12.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
